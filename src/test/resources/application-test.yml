@@ -1,0 +1,15 @@
+# Used by integration tests. The real datasource comes from Testcontainers (@ServiceConnection);
+# these values only satisfy the placeholders in application.yml.
+spring:
+  datasource:
+    url: jdbc:postgresql://unused:5432/unused
+    username: unused
+    password: unused
+
+app:
+  jwt:
+    secret: test-secret-test-secret-test-secret-0123456789
+  cors:
+    allowed-origins: http://localhost:3000
+  rate-limit:
+    auth-requests-per-minute: 1000
